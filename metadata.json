@@ -1,0 +1,10 @@
+{
+  "name": "DailyHabit",
+  "description": "Daily Habit Log & Dashboard with AI Mindset Coach and Mood Tracker.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
