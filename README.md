@@ -1,3 +1,7 @@
+## 📸 Preview
+
+![Preview](https://github.com/Hasanmudzakir4/daily-habit/blob/main/src/assets/preview.png)
+
 # DailyHabit 🌙
 
 DailyHabit is a modern and responsive journaling and habit tracking web application built with React and Tailwind CSS. Designed with a clean interface and light/dark mode support, DailyHabit helps users record daily activities, track positive habits, and maintain consistency in a simple and comfortable way.
@@ -17,16 +21,6 @@ With a clean interface, responsive layout, and light/dark mode support, DailyHab
 - ⚡ Fast and lightweight interface
 - 🎨 Clean and minimal design
 - 🔥 Smooth user experience
-
----
-
-## 📸 Preview
-
-Add your application screenshots here.
-
-```md
-/src/assets/preview.png
-```
 
 ---
 
